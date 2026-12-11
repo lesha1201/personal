@@ -6,7 +6,7 @@ import { Inter } from 'next/font/google';
 import appleTouchIcon from '~/public/meta/apple-touch-icon.png';
 import favicon from '~/public/meta/favicon.ico';
 import faviconSvg from '~/public/meta/favicon.svg';
-import { Header, PageContainer } from '@/components';
+import { Footer, Header, PageContainer } from '@/components';
 import { DESCRIPTION, FULL_NAME, SITE_URL } from '@/config';
 import { getMetadata } from '@/metadata';
 import { ThemeProvider } from './_components';
@@ -39,6 +39,7 @@ export default function RootLayout({
         <ThemeProvider>
           <Header />
           <PageContainer>{children}</PageContainer>
+          <Footer />
         </ThemeProvider>
 
         <Analytics />
